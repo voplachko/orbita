@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Orbita launch screen.
+  Static by design (Apple HIG «Launching»): it must look exactly like the first frame
+  of SplashView — same background (#0F212F, sampled from the illustrations), same
+  160 × 160 pt mark, centered in the safe area. SplashView takes over from here.
+  If you change anything here, change SplashView.markSize / background too.
+-->
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Orb-Ls-VC1">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <scene sceneID="Orb-Ls-SC1">
+            <objects>
+                <viewController id="Orb-Ls-VC1" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Orb-Ls-VW1">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="LaunchMark" translatesAutoresizingMaskIntoConstraints="NO" id="Orb-Ls-IMG">
+                                <rect key="frame" x="116.5" y="346" width="160" height="160"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="160" id="Orb-Ls-CW1"/>
+                                    <constraint firstAttribute="height" constant="160" id="Orb-Ls-CH1"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Orb-Ls-SAF"/>
+                        <color key="backgroundColor" name="LaunchBackground"/>
+                        <constraints>
+                            <constraint firstItem="Orb-Ls-IMG" firstAttribute="centerX" secondItem="Orb-Ls-SAF" secondAttribute="centerX" id="Orb-Ls-CX1"/>
+                            <constraint firstItem="Orb-Ls-IMG" firstAttribute="centerY" secondItem="Orb-Ls-SAF" secondAttribute="centerY" id="Orb-Ls-CY1"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Orb-Ls-FR1" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="53" y="375"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="LaunchMark" width="160" height="160"/>
+        <namedColor name="LaunchBackground">
+            <color red="0.058823529411764705" green="0.12941176470588237" blue="0.18431372549019609" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>
